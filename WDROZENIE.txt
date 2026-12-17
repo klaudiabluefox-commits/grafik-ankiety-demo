@@ -1,0 +1,7 @@
+GRAFIK Ankiety 2.7 – edycja (wersja testowa)
+1. Zachowaj kopię działającego Code.gs i strony. Kod w przesłanym RAR był starszy niż działający kod z rozmowy; nowy zachowuje PNG etat i CSV zlecenie.
+2. W projekcie Apps Script formularza zastąp Code.gs. W Usługi (+) dodaj Drive API (v3). Uruchom setupRegistry jako właściciel, zaakceptuj uprawnienia. Sprawdź, że GRAFIK_rejestr_prywatny nie jest udostępniony.
+3. Wdróż nową wersję istniejącego wdrożenia web app. Zachowaj URL /exec w config.js. Nie zmieniaj archiwizatora.
+4. Opublikuj index.html, app.js, style.css, config.js, favicon.png, .nojekyll, admin.html. Nie publikuj Code.gs ani rejestru na GitHub.
+5. Na fikcyjnych danych i przyszłym miesiącu sprawdź zapis etatu i zlecenia, kod, wczytanie, edycję, ten sam ID pliku i brak duplikatu. Sprawdź błędny kod. W razie błędu sieci nie ponawiaj w ciemno – sprawdź Drive. Fetch/CORS wymaga rzeczywistego testu wdrożenia.
+Edycja i nowe zgłoszenia zamykają się z początkiem miesiąca, według Europe/Warsaw. Starsze ankiety nie mają kodów. Kod jest tajnym kluczem dostępu; nie udostępniaj go innym. Brak uwierzytelnienia pracowników, ochrony przed spamem i transakcji obejmującej jednocześnie plik i rejestr; wymagane testy i zgoda organizacji przed danymi rzeczywistymi. Przy awarii aktualizacji rejestru po aktualizacji pliku administrator musi uzgodnić dane.
